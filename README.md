@@ -20,7 +20,17 @@ Python, Pandas, Matplotlib
 - Vaccination totals vary greatly between countries due to population size.
 - A 7-day moving average helps reveal the real trend in daily vaccinations.
 - Comparing countries shows differences in vaccination rollout speed.
+### Vaccination trend
 
+![Trend](outputs/figures/trend_total_vaccinations.png)
+
+### Top 10 countries by total vaccinations
+
+![Top10](outputs/figures/top10_total_vaccinations.png)
+
+### Poland daily vaccinations (7-day moving average)
+
+![Poland](outputs/figures/poland_daily_vaccinations_ma7.png)
 ## How to run
 ```bash
 pip install -r requirements.txt
